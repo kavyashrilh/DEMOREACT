@@ -1,0 +1,43 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.landingPageContainer{
+  height: 100vh;
+  width: 100vw;
+  background: url("/public/background.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.landingPageContainer .nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.landingPageContainer .nav  h2{
+  color: white;
+  font-weight: 900;
+  margin-top: 2rem;
+  padding-left: 2rem;
+}
+
+.landingPageContainer .nav .navlist{
+  color: white;
+  display: flex;
+  gap: 2.2rem;
+  align-items: center;
+  margin: 2rem;
+  padding: 2rem;
+}
+
+
+
+.container{
+  color: white;
+  display: flex;
+ 
+  justify-content: space-between;
+}
+
+  
